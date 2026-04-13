@@ -1,0 +1,13 @@
+climate_zone,city,utility,demand_charge,rate_name,source
+1A,Miami FL,Florida Power & Light Co.,9.11,CST-1 Curtailable Service-TOU,OpenEI URDB API
+2A,Houston TX,fallback,11.0,EIA TX avg (deregulated),fallback
+2B,Phoenix AZ,Arizona Public Service Co,10.01,Medium General Service (101 kW - 400 kW) Time of Use (Rate Schedule E-32TOU M Instrument-Rated Meters),OpenEI URDB API
+3A,Atlanta GA,Georgia Power Co,9.57,Schedule TOU-EO-7 - Time Of Use - Energy Only,OpenEI URDB API
+3B,Los Angeles CA,Los Angeles Department of Water & Power,39.22,PG&E B19S (actual client bill),actual bill override
+3C,San Francisco CA,fallback,39.22,PG&E B19S actual bill,fallback
+4A,Baltimore MD,Baltimore Gas & Electric Co,3.69,Schedule GL (Secondary Voltage),OpenEI URDB API
+4B,Albuquerque NM,Public Service Co of NM,17.14,3B General Power TOU (Customer-Owned Transformer),OpenEI URDB API
+4C,Seattle WA,"City of Seattle, Washington (Utility Company)",1.69,Schedule MDD - Medium Network General Service (Transformer Investment Discount),OpenEI URDB API
+5A,Chicago IL,Commonwealth Edison Co,6.67,BES-Very large load delivery class,OpenEI URDB API
+6A,Minneapolis MN,Northern States Power Co - Minnesota (South Dakota),11.75,General Service Primary Voltage (E15),OpenEI URDB API
+6B,Helena MT,NorthWestern Corporation,6.24,GSEDS-1 Secondary Demand,OpenEI URDB API
