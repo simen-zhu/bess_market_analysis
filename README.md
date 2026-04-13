@@ -59,6 +59,10 @@ Texas = high-potential but requires active energy trading expertise and ancillar
 | `03_seasonal_analysis.png` | 3 | Summer vs winter BESS strategy for LA warehouse |
 | `04_market_screening.png` | 4 | **Final output** — Market tier classification, 8 cities |
 
+### Final Output — Market Screening Results
+
+![Market Screening Results](outputs/charts/04_market_screening.png)
+
 ---
 
 ## Project Structure
